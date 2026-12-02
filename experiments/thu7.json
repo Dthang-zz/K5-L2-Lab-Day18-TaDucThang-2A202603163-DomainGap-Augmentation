@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp hai thay đổi có ích: mosaic (thu5) và bản sao synth đổi phong cách FDA (thu6) để xem tác dụng có cộng dồn không.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "mosaic": 1.0},
+  "offline": {"copies": 1, "style": "fda", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

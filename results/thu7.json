@@ -1,0 +1,88 @@
+{
+  "name": "thu7",
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp hai thay đổi có ích: mosaic (thu5) và bản sao synth đổi phong cách FDA (thu6) để xem tác dụng có cộng dồn không.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "mosaic": 1.0
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 344,
+  "labels": "cd11b992ecfe",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 6,
+        "fp": 7,
+        "ap50": 47.3,
+        "recall": 28.6,
+        "precision": 46.2
+      },
+      "car": {
+        "support": 101,
+        "tp": 64,
+        "fp": 15,
+        "ap50": 71.6,
+        "recall": 63.4,
+        "precision": 81.0
+      },
+      "all": {
+        "support": 122,
+        "tp": 70,
+        "fp": 22,
+        "ap50": 59.4,
+        "recall": 57.4,
+        "precision": 76.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

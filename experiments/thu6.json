@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, tạo thêm 1 bản sao mỗi ảnh synth đổi phong cách FDA theo màu ảnh train thật để thu hẹp domain gap.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4},
+  "offline": {"copies": 1, "style": "fda", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

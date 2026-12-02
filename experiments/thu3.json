@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu1 (tốt nhất), bật lật ngang 0.5 để tăng đa dạng hướng xe/người mà không làm hỏng box.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

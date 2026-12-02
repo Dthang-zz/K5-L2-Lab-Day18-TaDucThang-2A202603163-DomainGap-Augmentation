@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu1 (tốt nhất), bật lật ngang 0.5 để tăng đa dạng hướng xe/người mà không làm hỏng box.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 237,
+  "labels": "cd11b992ecfe",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 8,
+        "fp": 7,
+        "ap50": 30.4,
+        "recall": 38.1,
+        "precision": 53.3
+      },
+      "car": {
+        "support": 101,
+        "tp": 62,
+        "fp": 10,
+        "ap50": 74.7,
+        "recall": 61.4,
+        "precision": 86.1
+      },
+      "all": {
+        "support": 122,
+        "tp": 70,
+        "fp": 17,
+        "ap50": 52.5,
+        "recall": 57.4,
+        "precision": 80.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

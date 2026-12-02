@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu7, dán thêm tối đa 2 người cắt từ simulator vào bản sao để tăng số mẫu person, lớp đang yếu nhất.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "mosaic": 1.0},
+  "offline": {"copies": 1, "style": "fda", "apply_to": "synth", "paste_person": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
